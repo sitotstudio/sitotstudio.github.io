@@ -82,6 +82,27 @@ permalink: /snapshot/
                 Submit
                 </button>
             </div>
+
+            <!-- Progress Bar -->
+            <div class="snapshot-progress-container">
+
+                <div class="snapshot-progress-label">
+                    <span>Snapshot Progress</span>
+                    <span id="progress-count">1 / 60</span>
+                </div>
+
+                <div class="snapshot-progress-track"
+                    role="progressbar"
+                    aria-label="Questionnaire progress"
+                    aria-valuemin="0"
+                    aria-valuemax="60"
+                    aria-valuenow="1"
+                    id="progress-bar">
+                    <div id="progress-fill" class="snapshot-progress-fill"></div>
+                </div>
+
+            </div>
+
         </div>
     </div>
 </section>
@@ -133,9 +154,28 @@ permalink: /snapshot/
         }
     }
 
+    // UPDATE QUESTIONNAIRE PROGRESS
+    function updateProgress() {
+        const total = questions.length;
+        const current = index + 1;
+
+        const percentage = (current / total) * 100;
+
+        document.getElementById("progress-count").textContent =
+            `${current} / ${total}`;
+
+        document.getElementById("progress-fill").style.width =
+            `${percentage}%`;
+
+        document.getElementById("progress-bar").setAttribute(
+            "aria-valuenow", current
+        );
+    }
+
     // SHOW CURRENT QUESTION
     window.showQuestion = function() {
         const q = questions[index];
+        updateProgress();
 
         document.getElementById("question-text").textContent = q.text;
 

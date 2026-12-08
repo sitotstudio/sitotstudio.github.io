@@ -1020,3 +1020,43 @@ body {
     /* Center vertically on the track */
     margin-top: -8px;
   }
+
+  /* Snapshot questionnaire progress bar */
+
+.snapshot-progress-container {
+    width: 80%;
+    max-width: 500px;
+    margin: 50px auto 20px;
+    text-align: center;
+}
+
+.snapshot-progress-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    color: #777;
+    font-size: 14px;
+}
+
+.snapshot-progress-track {
+    width: 100%;
+    height: 12px;
+    background-color: #e5e5e5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.snapshot-progress-fill {
+    width: 0%;
+    height: 100%;
+    background-color: #9edb8d;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+@media (max-width: 767px) {
+    .snapshot-progress-container {
+        width: 90%;
+        margin-top: 40px;
+    }
+}
