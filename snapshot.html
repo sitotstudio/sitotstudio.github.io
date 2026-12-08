@@ -65,9 +65,21 @@ permalink: /snapshot/
 
             <div class="slider-wrapper" style="margin-top: 50px;">
                 <input id="slider" type="range" min="0.0" max="1.0" step="0.01" value="0.5"
-                    class="form-range" style="width: 80%;">
+                    class="form-range">
             </div>
-            <p><br>Value: <span id="slider-value">0.50</span></p>
+
+            <div class="slider-labels">
+                <span>No</span>
+                <span>Yes</span>
+            </div>
+
+            <div class="slider-value-display">
+                <span id="slider-value">0.50</span>
+            </div>
+              
+            <p class="slider-hint text-muted">
+                Slide to where it feels right between 0.00 and 1.00
+            </p>
 
             <div style="margin-top: 40px;">
                 <button id="back-btn" class="btn btn-secondary btn-xl" style="display:none; margin-right: 10px;">
