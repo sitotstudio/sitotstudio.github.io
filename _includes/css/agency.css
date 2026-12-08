@@ -949,7 +949,49 @@ body {
     }
   }
 
+  /* Snapshot landing page */
+  .snapshot-start-form {
+    width: calc(100% - 40px);
+    max-width: 400px;
+    margin: 25px auto;
+    padding: 25px;
+    box-sizing: border-box;
+    background: #f8f8f8;
+    border-radius: 10px;
+    text-align: center;
+  }
+
+  .snapshot-start-form .form-group {
+    margin-bottom: 18px;
+    text-align: left;
+  }
+
+  .snapshot-start-form label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 14px;
+  }
+
+  .snapshot-start-form .form-control {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .snapshot-start-form button {
+    margin-top: 8px;
+  }
+
+  @media (max-width: 767px) {
+    .snapshot-start-form {
+        width: calc(100% - 48px);
+        max-width: 360px;
+        padding: 22px;
+        margin: 20px auto;
+    }
+  }
+
   /* Questionnaire styling */
+
   /* Give the questionnaire area padding on left/right */
   .quiz-container {
     padding-left: 1.2rem;

@@ -23,18 +23,17 @@ permalink: /snapshot/
                         We manually run each response locally and write a short interpretation of your results to help make sense of the bar chart, so it may take up to 24 hours to receive your results via email.
                         <br>
                         If you have not received your results, please email us, sometimes it gets caught in spam or email typos occur!
-                        <br><br>
-                        By completing the snapshot quiz, you agree for us to store your responses and use them to calculate your visual descriptor results.
                     </h3>
                 </div>
                 <h3 class="section-subheading text-muted">
-                    Every response is on a slider, be as specific as you'd like. Answers range from <strong>0.0 (0%)</strong> (hard disagree) 
-                    to <strong>1.00 (100%)</strong> (fully agreed), adjustable in increments of <strong>0.01 (1%)</strong>.<br>
+                    Every response is on a slider, be as specific as you'd like.<br>
                     If you're unsure or feel something doesn't apply to you, choose <strong>0.5 (50%)</strong>.<br>
                     Keep in mind there are no wrong answers!
+                    <br><br>
+                    By completing the snapshot quiz, you agree for us to store your responses and use them to calculate your visual descriptor results.
                 </h3>
 
-                <div style="max-width: 400px; margin: 15px auto; text-align: center;">
+                <div class="snapshot-start-form">
 
                     <div class="form-group">
                         <label>Name or UID</label>
@@ -46,7 +45,7 @@ permalink: /snapshot/
                         <input type="email" id="emailInput" class="form-control" placeholder="you@example.com">
                     </div>
 
-                    <button class="btn btn-primary btn-xl" style="margin-top: 25px;" onclick="startSnapshot()">
+                    <button class="btn btn-primary btn-xl" onclick="startSnapshot()">
                         Begin
                     </button>
 
@@ -69,8 +68,8 @@ permalink: /snapshot/
             </div>
 
             <div class="slider-labels">
-                <span>No</span>
-                <span>Yes</span>
+                <span>Hard disagree</span>
+                <span>Fully agreed</span>
             </div>
 
             <div class="slider-value-display">
@@ -78,7 +77,7 @@ permalink: /snapshot/
             </div>
               
             <p class="slider-hint text-muted">
-                Slide to where it feels right between 0.00 and 1.00
+                Slide to where it feels right, 0.5 to skip
             </p>
 
             <div style="margin-top: 40px;">
