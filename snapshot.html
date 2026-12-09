@@ -14,7 +14,7 @@ permalink: /snapshot/
                     style="display: inline-block; margin: 10px 0 25px;">
                     Say more
                 </a>
-                <div class="snapshot-info" style="margin: 10px auto;">
+                <div class="snapshot-info" style="margin: 10px auto; padding-left: 22px; padding-right: 22px; box-sizing: border-box;">
                     <h3 class="section-subheading text-muted">
                         Please use the same email for your snapshot and your booking.
                         <br>
@@ -26,15 +26,13 @@ permalink: /snapshot/
                     </h3>
                 </div>
 
-                <div class="snapshot-start-form">
+                <h3 class="section-subheading text-muted" style="margin: 10px auto; padding-left: 22px; padding-right: 22px; box-sizing: border-box;">
+                    Keep in mind there are no wrong answers!
+                    <br><br>
+                    By completing the snapshot quiz, you agree for us to store your responses and use them to calculate your visual descriptor results.
+                </h3>
 
-                    <h3 class="section-subheading text-muted">
-                        Every response is on a slider, be as specific as you'd like.<br>
-                        If you're unsure or feel something doesn't apply to you, choose <strong>0.5 (50%)</strong>.<br>
-                        Keep in mind there are no wrong answers!
-                        <br><br>
-                        By completing the snapshot quiz, you agree for us to store your responses and use them to calculate your visual descriptor results.
-                    </h3>
+                <div class="snapshot-start-form">
 
                     <div class="form-group">
                         <label>Name or UID</label>
@@ -78,7 +76,7 @@ permalink: /snapshot/
             </div>
               
             <p class="slider-hint text-muted">
-                Slide to where it feels right, 0.5 to skip
+                Slide to where it feels right, 0.50 to skip
             </p>
 
             <div style="margin-top: 40px;">
@@ -160,6 +158,10 @@ permalink: /snapshot/
             // Make sure your JSON has the right structure
             questions = data.questions; 
             showQuestion();
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
         } catch (err) {
             console.error("Error fetching questions:", err);
             document.getElementById("question-text").innerText = "Failed to load questions.";
