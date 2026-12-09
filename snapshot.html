@@ -14,7 +14,7 @@ permalink: /snapshot/
                     style="display: inline-block; margin: 10px 0 25px;">
                     Say more
                 </a>
-                <div class="snapshot-info" style="margin: 10px auto; padding-left: 22px; padding-right: 22px; box-sizing: border-box;">
+                <div class="snapshot-info" style="display: none; margin: 10px auto; padding-left: 22px; padding-right: 22px; box-sizing: border-box;">
                     <h3 class="section-subheading text-muted">
                         Please use the same email for your snapshot and your booking.
                         <br>
@@ -281,7 +281,7 @@ permalink: /snapshot/
         btn.addEventListener('click', function (e) {
           e.preventDefault();
   
-          const content = btn.nextElementSibling;
+          const content = document.querySelector('.snapshot-info');
           const isExpanded = btn.getAttribute('aria-expanded') === 'true';
   
           content.style.display = isExpanded ? 'none' : 'block';
