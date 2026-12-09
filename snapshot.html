@@ -158,6 +158,8 @@ permalink: /snapshot/
             // Make sure your JSON has the right structure
             questions = data.questions; 
             showQuestion();
+
+            // Scroll to top of page to see questions if user has small screen and scrolled down to begin
             window.scrollTo({
                 top: 0,
                 behavior: "smooth"
@@ -290,4 +292,4 @@ permalink: /snapshot/
         });
       });
     });
-  </script>
+</script>
